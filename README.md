@@ -95,3 +95,10 @@ ros2 run fixed_wing_control control_node
 1. `control_node` sabit kanat `VEHICLE_CMD_NAV_TAKEOFF` ve `ARM` komutlarını `/fmu/in/vehicle_command_v1` üzerinden gönderir.
 2. Uçak pistte hızlanıp havalanır ve 25 metre güvenli irtifaya ulaştığında `OFFBOARD` moduna geçer.
 3. 10 Hz `OffboardControlMode` kalp atışı eşliğinde `TrajectorySetpoint` mesajlarıyla 40 metre irtifada 4 noktalı dikdörtgen rota döngüsünü otonom olarak takip eder.
+
+# Simülasyon Uçuşu
+
+
+https://github.com/user-attachments/assets/d502a756-32b2-4b7e-8ccd-429a0a022646
+
+
